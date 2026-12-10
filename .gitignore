@@ -1,0 +1,9 @@
+# Only the website itself goes online. Everything else stays on this computer.
+/*
+!/index.html
+!/styles.css
+!/main.js
+!/data.js
+!/.gitignore
+!/assets/
+assets/**/*.json
